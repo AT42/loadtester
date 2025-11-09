@@ -1,0 +1,86 @@
+.task-item {
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 1.5rem;
+  transition: all 0.3s;
+  background: #fafafa;
+}
+
+.task-item:hover {
+  border-color: #2196f3;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.task-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.task-id {
+  font-family: 'Courier New', monospace;
+  font-size: 0.85rem;
+  color: #666;
+  flex: 1;
+  min-width: 200px;
+}
+
+.task-status {
+  font-weight: 600;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.btn-delete {
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  color: #999;
+  cursor: pointer;
+  padding: 0 0.5rem;
+  line-height: 1;
+  transition: color 0.3s;
+}
+
+.btn-delete:hover {
+  color: #f44336;
+}
+
+.task-progress {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 0.75rem;
+}
+
+.progress-bar-container {
+  flex: 1;
+  height: 24px;
+  background-color: #e0e0e0;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.progress-bar {
+  height: 100%;
+  transition: width 0.3s ease;
+  border-radius: 12px;
+}
+
+.progress-text {
+  font-weight: 600;
+  color: #555;
+  min-width: 45px;
+  text-align: right;
+}
+
+.task-message {
+  color: #666;
+  font-size: 0.9rem;
+  font-style: italic;
+}
+
